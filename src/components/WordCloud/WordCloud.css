@@ -1,0 +1,29 @@
+.word-cloud {
+  flex: 2;
+  min-height: 500px;
+  position: relative;
+  background: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  margin: 0;
+  overflow: visible;
+}
+.topic {
+  position: absolute;
+  transition: transform 0.2s ease;
+  padding: 0;
+  white-space: nowrap;
+  cursor: pointer;
+  font-family: 'Comic Sans MS', 'Segoe UI', Arial, Helvetica, sans-serif;
+  background: none;
+}
+.topic:hover {
+  transform: scale(1.1);
+  opacity: 0.8;
+}
+
+
+
+
+
